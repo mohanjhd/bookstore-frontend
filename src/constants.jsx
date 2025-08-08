@@ -1,0 +1,1 @@
+export const backendURL = "https://bookstore-nrc0.onrender.com";
